@@ -6,6 +6,16 @@
   - compass
 - [Go 1.4+](#howtogo)
 
+## Installation
+
+1. Clone the repo `git clone https://github.com/hamcha/maud`
+2. Get inside `cd maud`
+3. Install the deps `npm install` (requires npm and compass)
+4. Change the stuff in `info.json`
+5. `make` (requires grunt-cli and the deps)
+6. You're there, just check the options `./maud -h`
+
+## Extra
 
 <a name="howtogo"></a>
 ### How to Go 1.4+
@@ -17,3 +27,5 @@ Step 1.
     bash all.bash
 
 Step 2. Add go/bin to your $PATH (or ln -s the files somewhere)
+
+Step 3. Remember to set $GOPATH to somewhere
