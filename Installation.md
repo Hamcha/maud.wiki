@@ -8,7 +8,7 @@
 
 
 <a name="howtogo"></a>
-## How to Go 1.4+
+### How to Go 1.4+
 
 Step 1.
 
