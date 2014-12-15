@@ -1,6 +1,7 @@
 ## Required apps/packages
 
-- Node.js / NPM
+- Node.js
+  - npm
   - grunt-cli
 - Ruby / Gem
   - compass
