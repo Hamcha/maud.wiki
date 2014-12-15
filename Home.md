@@ -1,6 +1,6 @@
 # Maud essentials
 
-## [Requirements and installation]
+## [[Requirements and installation|Installation]]
 
 ## Configs
 
