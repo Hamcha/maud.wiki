@@ -26,6 +26,6 @@ Step 1.
     cd go/src
     bash all.bash
 
-Step 2. Add go/bin to your $PATH (or ln -s the files somewhere)
+Step 2. Add go/bin to your `$PATH` (or `ln -s` the files somewhere)
 
-Step 3. Remember to set $GOPATH to somewhere
+Step 3. Remember to set `$GOPATH` to somewhere
