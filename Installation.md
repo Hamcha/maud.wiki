@@ -18,6 +18,10 @@
 
 ## Extra
 
+### Keeping it safe
+
+Maud doesn't manage bans and doesn't even do HTTPS (which means basic auth is totally unencrypted and interceptable) so it's advisable you use a HTTPS reverse proxy (such as nginx) to mitigate this problems.
+
 <a name="howtogo"></a>
 ### How to Go 1.4+
 
