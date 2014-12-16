@@ -22,7 +22,7 @@ Maud needs to connect to a MongoDB server on startup; by default, it will try to
 
 ### Keeping it safe
 
-Maud doesn't manage bans and doesn't even do HTTPS (which means basic auth is totally unencrypted and interceptable) so it's advisable you use a HTTPS reverse proxy (such as nginx) to mitigate this problems.
+Maud doesn't manage bans and doesn't even do HTTPS (which means basic auth is totally unencrypted and interceptable) so you should use a HTTPS reverse proxy (such as nginx) to mitigate these problems.
 
 <a name="howtogo"></a>
 ### How to Go 1.4+
