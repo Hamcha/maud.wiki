@@ -7,6 +7,8 @@
   - compass
 - [Go 1.4+](#howtogo)
 
+Maud needs to connect to a MongoDB server on startup; by default, it will try to connect to `localhost:27017`, but a different location can be specified with the `-dburl` flag.
+
 ## Installation
 
 1. Clone the repo `git clone https://github.com/hamcha/maud`
