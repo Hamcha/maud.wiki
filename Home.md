@@ -2,4 +2,6 @@
 
 ## [[Requirements and installation|Installation]]
 
+## [[BBCode / Markdown guide|Formatting reference sheet]]
+
 ## [[Tips & Tricks]]
