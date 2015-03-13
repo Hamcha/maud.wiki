@@ -22,7 +22,20 @@ Maud needs to connect to a MongoDB server on startup; by default, it will try to
 
 ### Keeping it safe
 
-Maud doesn't manage bans and doesn't even do HTTPS (which means basic auth is totally unencrypted and interceptable) so you should use a HTTPS reverse proxy (such as nginx) to mitigate these problems.
+Maud has a module for blacklisting users based on their IP and/or User Agent. If want to use it, you'll need to create a `blacklist.conf` file containing a JSON object with key-pairs of banned users, like:
+```js
+{
+    "User 1": {
+        "Criteria": "ALL", // must match both IP and UA checks; change to another string to match any of them
+        "IP": "^192\.",    // can use regexes for IP
+        "UserAgent": "^Mozilla",   // can use regexes for UA too
+        "Reason": "Being nagging", // this will be displayed to the banned user
+        "Action": "ban" // "ban": disallow access to this user; "captcha": require captcha for replying.
+    }
+}
+If you ever use the "captcha" action, you need to [configure the capthas](#Captcha conf) too.
+```
+Please note that maud doesn't do HTTPS (which means basic auth is totally unencrypted and interceptable) so you should use a HTTPS reverse proxy (such as nginx) to secure your connection.
 
 <a name="howtogo"></a>
 ### How to Go 1.4+
@@ -36,3 +49,28 @@ Step 1.
 Step 2. Add go/bin to your `$PATH` (or `ln -s` the files somewhere)
 
 Step 3. Remember to set `$GOPATH` to somewhere
+
+### Captcha conf
+Configuring the captchas is required only if you use the "captcha" Action in the `blacklist.conf` file.
+If you do, you need to provide a `captcha.conf` file containing a JSON array of objects with the conf values.
+Captchas consist in:  
+  1. an image which will be shown in the reply form
+  2. a question which will be presented to the user
+  3. an answer to said question.
+
+Sample configuration:
+```json
+[
+    { 
+        "ImgPath": "/static/images/foo.png",
+        "Question": "what number is this?",
+        "Answer": "42"
+    },
+    { 
+        "ImgPath": "/static/images/bar.png",
+        "Question": "what word is this?",
+        "Answer": "sedimentary"
+    }
+]
+```
+Answer is **not** case sensitive and **whitespaces don't matter** (i.e. *Maud Pie* is the same as *maudpie*).
