@@ -34,7 +34,7 @@ Maud has a module for blacklisting users based on their IP and/or User Agent. If
     }
 }
 ```
-If you ever use the "captcha" action, you need to [configure the capthas](#Captcha conf) too.
+If you ever use the "captcha" action, you need to [configure the capthas](#captcha-conf) too.
 Please note that maud doesn't do HTTPS (which means basic auth is totally unencrypted and interceptable) so you should use a HTTPS reverse proxy (such as nginx) to secure your connection.
 
 <a name="howtogo"></a>
