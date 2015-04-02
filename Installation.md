@@ -1,5 +1,5 @@
-## Required apps/packages
-
+# Building from source
+## Required apps/packages  
 - Node.js
   - npm
   - grunt-cli
@@ -9,8 +9,7 @@
 
 Maud needs to connect to a MongoDB server on startup; by default, it will try to connect to `localhost:27017`, but a different location can be specified with the `-dburl` flag.
 
-## Installation
-
+## Installation  
 1. Clone the repo `git clone https://github.com/hamcha/maud`
 2. Get inside `cd maud`
 3. Install the deps `npm install` (requires npm and compass)
@@ -18,10 +17,14 @@ Maud needs to connect to a MongoDB server on startup; by default, it will try to
 5. `make` (requires grunt-cli and the deps)
 6. You're there, just check the options `./maud -h`
 
-## Extra
+# Using the dockerized binary
+If you have [Docker](https://github.com/docker/docker) installed, you can pull the latest maud build from Docker Hub via `docker pull silverweed/maud:latest`.
 
-### Keeping it safe
+See [the instructions on the repo](https://registry.hub.docker.com/u/silverweed/maud/) for the details.
 
+# Extra
+
+### Keeping it safe  
 Maud has a module for blacklisting users based on their IP and/or User Agent. If want to use it, you'll need to create a `blacklist.conf` file containing a JSON object with key-pairs of banned users, like:
 ```js
 {
@@ -38,8 +41,7 @@ If you ever use the "captcha" action, you need to [configure the capthas](#captc
 Please note that maud doesn't do HTTPS (which means basic auth is totally unencrypted and interceptable) so you should use a HTTPS reverse proxy (such as nginx) to secure your connection.
 
 <a name="howtogo"></a>
-### How to Go 1.4+
-
+### How to Go 1.4+  
 Step 1.
 
     git clone https://github.com/golang/go --branch release-branch.go1.4 --single-branch
