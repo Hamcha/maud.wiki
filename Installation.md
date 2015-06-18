@@ -40,6 +40,11 @@ Maud has a module for blacklisting users based on their IP and/or User Agent. If
 If you ever use the "captcha" action, you need to [configure the capthas](#captcha-conf) too.
 Please note that maud doesn't do HTTPS (which means basic auth is totally unencrypted and interceptable) so you should use a HTTPS reverse proxy (such as nginx) to secure your connection.
 
+There's an additional check used for crunchy.rocks, that is, GeoIP checking and forcing captchas on all non-italian hosts.
+To download the GeoIP database, you can use this simple command:
+
+    curl http://geolite.maxmind.com/download/geoip/database/GeoLite2-Country.mmdb.gz | gunzip > geoip.mmdb
+
 <a name="howtogo"></a>
 ### How to Go 1.4+  
 Step 1.
