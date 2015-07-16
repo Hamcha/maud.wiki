@@ -6,7 +6,7 @@
 
 `[u]underlined text[/u]` <u>underlined text</u>
 
-`[strike]striked text[/strike]` <strike>striked text</strike>
+`[s]striked text[/s]` <strike>striked text</strike>
 
 `[img]https://crunchy.rocks/static/images/favicons/favicon.ico[/img]` <img src="https://crunchy.rocks/static/images/favicons/favicon.ico" width=32 />
 
@@ -18,11 +18,17 @@
 
 `[youtube]https://www.youtube.com/watch?v=NCGdFkR7K7g[/youtube]`
 
+`[video]http://webm.land/media/qMg6.webm[/video]`
+
+`[pre]text with preserved whitespaces, newlines and unparsed bbcode tags[/pre]`
+
 ## Markdown
 
 `**bold text**` **bold text**
 
 `*italic text*` *italic text*
+
+`~~striked text~~` ~~striked text~~
 
 `[best database](https://olegdb.org/)` <a href="https://olegdb.org/">best database</a>
 
