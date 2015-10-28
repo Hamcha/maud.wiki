@@ -4,4 +4,5 @@
 
 | Timestamp | Status |
 |:-:|---|
+| 2015/28/10 12:04 |  Rebooting server |
 | 2015/28/10 09:57 |  **Started** |
