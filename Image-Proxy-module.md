@@ -1,5 +1,3 @@
-(Status: currently in development)
-
 The `proxy` module is an opt-in plugin which enables maud to fetch the externally linked images locally and serve them from an internal domain. The purpose of this is achieving full-HTTPS and a slightly lower access time to said resources, as well as being able to know the size of each image / resize them, etc.
 
 ### How does it work
