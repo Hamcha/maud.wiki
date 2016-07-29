@@ -13,7 +13,7 @@ Maud needs to connect to a MongoDB server on startup; by default, it will try to
 1. Clone the repo `git clone https://github.com/hamcha/maud`
 2. Get inside `cd maud`
 3. Install the deps `npm install` (requires npm and compass)
-4. Change the stuff in `info.json`
+4. Copy `info.json.sample` to `info.json` and customize it (if you want, do the same with `admin.conf.sample` and `captcha.conf.sample`)
 5. `make` (requires grunt-cli and the deps)
 6. You're there, just check the options `./maud -h`
 
@@ -32,8 +32,8 @@ Maud has a module for blacklisting users based on their IP and/or User Agent. If
         "Criteria": "ALL", // must match both IP and UA checks; change to another string to match any of them
         "IP": "^192\.",    // can use regexes for IP
         "UserAgent": "^Mozilla",   // can use regexes for UA too
-        "Reason": "Being nagging", // this will be displayed to the banned user
-        "Action": "ban" // "ban": disallow access to this user; "captcha": require captcha for replying.
+        "Reason": "Being nagging", // this will be displayed to the banned user (may be empty)
+        "Action": "ban" // "ban": disallow access to this user; "captcha": require captcha for replying. CASE SENSITIVE, so use lowercase "ban" and "captcha".
     }
 }
 ```
