@@ -1,6 +1,10 @@
-**Current status:** Normal operation
+**Current status:** Normal operation (Pending major system upgrade)
 
-### Update to FreeBSD 10.2
+### Update to FreeBSD 11.0-RELEASE
+
+> Scheduled for **Oct 9 2016**
+
+### Update to FreeBSD 10.2-STABLE
 
 | Timestamp | Status |
 |:-:|---|
