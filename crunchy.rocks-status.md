@@ -2,7 +2,7 @@
 
 ### Update to FreeBSD 11.0-RELEASE
 
-> Scheduled for ~~**Oct 9 2016**~~**Whenever FreeBSD 11 is out**
+> Scheduled for **Oct 30th, 2016**
 
 ### Update to FreeBSD 10.2-STABLE
 
