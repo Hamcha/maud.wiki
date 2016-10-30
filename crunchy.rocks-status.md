@@ -4,6 +4,7 @@
 
 | Timestamp | Status |
 |:-:|---|
+| 2015/10/30 13:20 |  Recompiling ports |
 | 2015/10/30 13:07 |  Installing system upgrade (pt. 2) |
 | 2015/10/30 13:05 |  Server rebooted |
 | 2015/10/30 12:57 |  Rebooting server |
