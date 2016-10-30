@@ -2,7 +2,11 @@
 
 ### Update to FreeBSD 11.0-RELEASE
 
-> Scheduled for **Oct 30, 2016**
+| Timestamp | Status |
+|:-:|---|
+| 2015/10/30 12:57 |  Rebooting server |
+| 2016/10/30 12:34 |  Installing upgrades (pt. 1) |
+| 2016/10/30 12:33 |  **Started** |
 
 ### Update to FreeBSD 10.2-STABLE
 
