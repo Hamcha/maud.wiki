@@ -4,7 +4,7 @@
 
 | Timestamp | Status |
 |:-:|---|
-| 2015/10/30 12:57 |  Server rebooted, recompiling packages |
+| 2015/10/30 13:05 |  Server rebooted, recompiling packages |
 | 2015/10/30 12:57 |  Rebooting server |
 | 2016/10/30 12:34 |  Installing system upgrade |
 | 2016/10/30 12:33 |  **Started** |
