@@ -1,4 +1,4 @@
-**Current status:** Normal operation (Pending major system upgrade)
+**Current status:** Down (Upgrading to 11.0-Release)
 
 ### Update to FreeBSD 11.0-RELEASE
 
