@@ -4,4 +4,4 @@
 
 ## [[BBCode / Markdown guide|Formatting reference sheet]]
 
-## [[Tips & Tricks]]
+## [Tips & Tricks](https://github.com/Hamcha/maud/wiki/Tips-&-Tricks)
