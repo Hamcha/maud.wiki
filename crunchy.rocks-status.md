@@ -1,4 +1,4 @@
-**Current status:** Expect downtime, hopefully not much..
+**Current status:** Everything should be fine
 
 ### Migration to zyg.ovh
 
