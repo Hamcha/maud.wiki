@@ -4,4 +4,5 @@
 
 | Timestamp | Status |
 |:-:|---|
+| 2019/06/18 15:17 |  Migrating database |
 | 2019/06/18 15:09 |  **Started** |
