@@ -1,10 +1,14 @@
 **Current status:** Everything should be fine
 
+### Migration to uchu.moe
+
+TODO
+
 ### Migration to zyg.ovh
 
 | Timestamp | Status |
 |:-:|---|
-| 2019/06/18 15:09 |  **Finished** |
+| 2019/06/18 ??:?? |  **Finished** |
 | 2019/06/18 16:26 |  All issues should have been solved |
 | 2019/06/18 15:34 |  /CR/ is up, but there are issues |
 | 2019/06/18 15:17 |  Migrating database |
