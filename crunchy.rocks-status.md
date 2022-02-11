@@ -2,7 +2,10 @@
 
 ### Migration to uchu.moe
 
-TODO
+| Timestamp | Status |
+|:-:|---|
+| 2022/02/11 01:45 |  Migrating data and changing DNS records |
+| 2022/02/11 01:43 |  **Started** |
 
 ### Migration to zyg.ovh
 
